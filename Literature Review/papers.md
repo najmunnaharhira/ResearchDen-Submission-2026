@@ -50,3 +50,21 @@ The 20 papers this review is based on. The PDFs are not stored here because they
 | 27 | Vasconcelos et al. (2023). Explanations Can Reduce Overreliance on AI Systems During Decision-Making. PACM HCI, 7(CSCW1), Article 129 | [arXiv:2212.06823](https://arxiv.org/abs/2212.06823) | 10.1145/3579605 |
 
 Note on #23: search turned up no confirmed DOI for a published (HCII/journal) version — only the arXiv preprint is verified. Check DBLP or Google Scholar before citing if a venue-specific DOI is needed.
+
+## Core papers added November 2026
+
+These four are added to meet the leads' rules (10 or more core papers from 2021 or later, no surveys). Bansal et al. (#26) and Vasconcelos et al. (#27) above also count as core.
+
+| # | Paper | Link |
+|---|---|---|
+| 28 | Joshi et al. (2023). Are Machine Rationales (Not) Useful to Humans? Measuring and Improving Human Utility of Free-Text Rationales. ACL | [2023.acl-long.392](https://aclanthology.org/2023.acl-long.392) |
+| 29 | Zhou et al. (2024). Relying on the Unreliable: The Impact of Language Models' Reluctance to Express Uncertainty. ACL | [2024.acl-long.198](https://aclanthology.org/2024.acl-long.198) |
+| 30 | Kim et al. (2024). "I'm Not Sure, But...": Examining the Impact of Large Language Models' Uncertainty Expression on User Reliance and Trust. FAccT | [arXiv:2405.00623](https://arxiv.org/abs/2405.00623) |
+| 31 | Madsen et al. (2024). Are self-explanations from Large Language Models faithful? Findings of ACL | [2024.findings-acl.19](https://aclanthology.org/2024.findings-acl.19) |
+
+## Status under the leads' rules
+
+- **Core (12):** #3 Si, #4 Steyvers, #5 Bo, #6 Rathi, #7 Wang, #8 Mehrazar, #26 Bansal, #27 Vasconcelos, #28 Joshi, #29 Zhou, #30 Kim, #31 Madsen.
+- **Dropped from the core set:** #1 Hoffman and #10 Banerjee (before 2021); #2 Rong, #9 Huang and #12 Winata (surveys).
+- **Background only (before 2021):** #21 to #25.
+- **Supporting, for the gap section:** #13 CodeMixBench, #15 BanglaTLit, #16 BnSentMix.

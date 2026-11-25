@@ -1,19 +1,16 @@
-# Topic proposal
+# Topic
 
-**Topic:** Human-Centered Explainable AI Beyond English: Trust, Reliance and Explanation Quality for Low-Resource and Code-Mixed Language Users, with Bangla and Banglish as a Case
+Row to add to the leads' topic list (row 9):
 
-**Research area:** [closest of the nine Research Den areas]
+**Topic Name:** **Human-Centered XAI Beyond English:** Review how people trust, understand and rely on explanations from AI systems and LLMs, and whether those explanations are faithful, when users or models work outside English. Compare user-study designs, reliance and faithfulness measures, and interventions such as uncertainty expressions and contrastive explanations. Identify what is missing for low-resource and code-mixed languages such as Bangla and Banglish.
 
-**Why:** Studies of how people understand and rely on AI explanations are almost all done in English. At the same time, Bangla and Banglish NLP work builds datasets and models but rarely asks whether users understand the model's explanations. This review covers both sides and identifies what is missing.
+**Proposed By:** Najmun Nahar
 
-**Questions:**
+**Tab name in the shared doc:** `NajmunNahar_HumanCenteredXAI_How Does Language Shape Human Reliance on AI Explanations`
 
-1. How do current studies measure whether an explanation works for people (trust, understanding, appropriate reliance)?
-2. What changes when the user, model or explanation is not in English?
-3. What would human-centered XAI for Bangla and Banglish users need?
+## Rules from the leads
 
-**Sources:** about 20 papers collected so far (see [papers.md](papers.md)), plus foundational XAI papers to be added.
-
-**Link to my project:** this connects to my technical project, BanglishCheck, an explainable Banglish AI-text detector.
-
-**Status:** waiting for approval from the leads.
+- Deadline: 10 December 2026. Individual work.
+- At least 2,000 words.
+- At least 10 core research papers from 2021 or later; no survey or review papers.
+- Critical analysis comparing papers, a comparison table, exact tool and dataset names with links, gaps (authors' vs own), 2 or 3 future directions, and a final paper table (title, year, link, type and venue, ranking, citations).
